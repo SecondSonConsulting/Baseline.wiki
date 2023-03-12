@@ -48,7 +48,7 @@ Any value that is not customized in the configuration profile will fall back to 
 - `--title "Your computer setup is complete"`
 - `--timer 120`
      - This option is only included by default if `Restart` is `true`.
-- `--message "Your device needs to restart before you can begin use."
+- `--message "Your device needs to restart before you can begin use."`
      - This is used if `Restart` is `true`.
 - `--message "Your device is ready for you."`
      - This is used if `Restart` is `false`.
