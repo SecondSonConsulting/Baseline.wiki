@@ -43,6 +43,7 @@ Any value that is not customized in the configuration profile will fall back to 
 - `--message "Feel free to step away, this could take 30 minutes or more. \n\nYour computer will restart when it's ready for use."`
 - `--width 900` 
 - `--height 550`
+- `--quitkey ']'`
 ### Dialog Success Window
 - `--title "Your computer setup is complete"`
 - `--timer 120`
