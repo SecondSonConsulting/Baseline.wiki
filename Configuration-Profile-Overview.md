@@ -1,4 +1,4 @@
-Baseline is designed to work off of a configuration profile. This configuration profile should be of the "System" type.
+Baseline is designed to work off of a configuration profile. This configuration profile should be of the "System" scope/type.
 
 If using the provided PKG, or an unmodified version of `Baseline.sh`, then the preference domain/payload type should be defined as `com.secondsonconsulting.baseline`
 
