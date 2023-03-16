@@ -13,8 +13,9 @@
 - If this file or folder exists on the computer running Baseline, the script will exit quietly
 - Use this if your deployment method lacks the ability to scope as needed, and prevent Baseline from running on computers you do not want it to run on.
 - You can have one of your defined Scripts create a "completion file" and then use this key to have Baseline check for completion before proceeding.
-- Do not escape whitespace with a `\`, "quoting" your path is fine but not required.
-
+- Do not escape whitespace with a `\`
+- Do not quote your file path, even if there are spaces
+- Avoid special characters
 ```
 <key>ExitCondition</key>
 <string>/Applications/Google Chrome.app</string>
