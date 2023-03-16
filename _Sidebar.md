@@ -12,3 +12,4 @@
 
 [Customizing Icons and Messaging](https://github.com/SecondSonConsulting/Baseline/wiki/Customizing-Icons-and-Messaging)
 
+[Defining Additional Features](https://github.com/SecondSonConsulting/Baseline/wiki/Defining-Additional-Features)
