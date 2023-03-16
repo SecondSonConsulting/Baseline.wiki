@@ -17,5 +17,5 @@
 
 ```
 <key>ExitCondition</key>
-<string>/usr/local/Baseline</string>
+<string>/Applications/Google Chrome.app</string>
 ```
