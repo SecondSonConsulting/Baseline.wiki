@@ -8,7 +8,7 @@
 
 [Configuration Profile Overview](https://github.com/SecondSonConsulting/Baseline/wiki/Configuration-Profile-Overview)
 
-[Defining Behavior](https://github.com/SecondSonConsulting/Baseline/wiki/Defining-Behavior)
+[Defining Packages Scripts and Installomator Labels](https://github.com/SecondSonConsulting/Baseline/wiki/Defining-Packages-Scripts-and-Installomator-Labels)
 
 [Customizing Icons and Messaging](https://github.com/SecondSonConsulting/Baseline/wiki/Customizing-Icons-and-Messaging)
 
