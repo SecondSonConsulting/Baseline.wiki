@@ -3,7 +3,7 @@
     
 ```
 <key>Restart</key>
-<false\>
+<false/>
 ```
 
 - If this key is provided, the device is not forced to restart and the final dialog window will not include a timer.
