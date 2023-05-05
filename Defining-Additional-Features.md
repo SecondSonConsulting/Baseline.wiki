@@ -20,3 +20,13 @@
 <key>ExitCondition</key>
 <string>/Applications/Google Chrome.app</string>
 ```
+
+## Configuring `CleanupAfterUse`
+- If `CleanupAfterUse` key is configured as `false`, then Baseline will not delete it's working directory `/usr/local/Baseline`.
+- The LaunchDaemon will still always be deleted, in order to prevent multiple runs.
+- This key defaults to `true` and can be omitted if you wish to keep the previous behavior to delete the Baseline folder.
+    
+```
+<key>CleanupAfterUse</key>
+<false/>
+```
