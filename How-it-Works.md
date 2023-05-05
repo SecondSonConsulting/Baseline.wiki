@@ -1,9 +1,11 @@
 ## Order of Operations
 
 Once the primary script is run, the following sequence occurs:
-1. Verifies a configuration file in the preference doman of `com.secondsonconsulting.baseline` is present on the device.
+1. Checks for a valid configuration profile
+    1. First checks if /usr/local/Baseline/BaselineConfig.plist exists and if so this will be used.
+    1. Checks for an installed mobileconfig profile in the com.secondsonconsulting.baseline preference domain
     1. Baseline will timeout after 10 minutes if a profile cannot be found.
-1. If Installomator labels are defined in the mobile configuration profile, then the latest version of Installomator is downloaded and installed.
+1. If Installomator labels are defined in the configuration, then the latest version of Installomator is downloaded and installed.
 1. The latest version of SwiftDialog is installed.
     1. This will be downloaded from Github, unless you bundle your own version and place it in `/usr/local/Baseline/Packages/SwiftDialog.pkg` 
 1. Baseline then waits until an active end user is logged in on the device.
@@ -12,7 +14,7 @@ Once the primary script is run, the following sequence occurs:
     1. There is no SwiftDialog component to `InitialScripts`. This is where you can customize your welcome experience to suit your use case by writing your own SwiftDialog script and calling it here.
 1. Once `InitialScripts` are completed, a SwiftDialog progress list will show each additional item as it is processed.
 1. Installomator is used to process any labels defined in the configuration profile
-2. Any packages defined inthe configuration profile are run.
+2. Any packages defined in the configuration profile are run.
 3. Any scripts defined in the configuration profile are run.
 4. If a custom app icon has been configured for SwiftDialog, then it will be reinstalled in order to pickup this icon.
 5. Baseline deletes the LaunchDaemon, so that it is not loaded again after a restart.
