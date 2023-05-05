@@ -10,4 +10,4 @@ Currently Baseline is not included in the iMazing Profile Editor default reposit
 For now, you can utilize iMazing by downloading the plist file in the [Profile Manifest](https://github.com/SecondSonConsulting/Baseline/tree/main/ProfileManifest) folder of this Github repo and then following the "Simple customization" instructions to get it in place on your workstation: https://imazing.com/guides/imazing-profile-editor-working-with-custom-preference-manifests
 
 ## Using a .plist File Instead of a Configuration Profile
-For advanced use cases, it may make more sense to use a .plist file than a mobileconfig file. You can modify the `BaselineConfig` variable in the script and define a custom location for a .plist file which contains your desired Baseline configuration. 
+A plist can be used in place of the mobileconfig profile by placing it in `/usr/local/Baseline/BaselineConfig.plist`. A file placed here will supercede a mobileconfig profile.
