@@ -1,15 +1,15 @@
-[Home](https://github.com/SecondSonConsulting/Baseline/wiki)
+### [Home](https://github.com/SecondSonConsulting/Baseline/wiki)
 
-[How it Works](https://github.com/SecondSonConsulting/Baseline/wiki/How-it-Works)
+### [How it Works](https://github.com/SecondSonConsulting/Baseline/wiki/How-it-Works)
 
-[Files and Folders](https://github.com/SecondSonConsulting/Baseline/wiki/Files-and-Folders)
+### [Files and Folders](https://github.com/SecondSonConsulting/Baseline/wiki/Files-and-Folders)
 
-[How to Initiate Baseline](https://github.com/SecondSonConsulting/Baseline/wiki/How-to-Initiate-Baseline)
+### [How to Initiate Baseline](https://github.com/SecondSonConsulting/Baseline/wiki/How-to-Initiate-Baseline)
 
-[Configuration Profile Overview](https://github.com/SecondSonConsulting/Baseline/wiki/Configuration-Profile-Overview)
+### [Configuration Profile Overview](https://github.com/SecondSonConsulting/Baseline/wiki/Configuration-Profile-Overview)
 
-[Defining Packages Scripts and Installomator Labels](https://github.com/SecondSonConsulting/Baseline/wiki/Defining-Packages-Scripts-and-Installomator-Labels)
+### [Defining Packages Scripts and Installomator Labels](https://github.com/SecondSonConsulting/Baseline/wiki/Defining-Packages-Scripts-and-Installomator-Labels)
 
-[Customizing Icons and Messaging](https://github.com/SecondSonConsulting/Baseline/wiki/Customizing-Icons-and-Messaging)
+### [Customizing Icons and Messaging](https://github.com/SecondSonConsulting/Baseline/wiki/Customizing-Icons-and-Messaging)
 
-[Defining Additional Features](https://github.com/SecondSonConsulting/Baseline/wiki/Defining-Additional-Features)
+### [Defining Additional Features](https://github.com/SecondSonConsulting/Baseline/wiki/Defining-Additional-Features)
