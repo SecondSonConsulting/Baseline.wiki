@@ -19,6 +19,6 @@
 - JumpCloud (Need contributions!)
 - Addigy (Need contributions!)
 - Kandji (Need contributions!)
-- Filewave (Need contributions!)
+- [FileWave](https://github.com/SecondSonConsulting/Baseline/wiki/Using-Baseline-via-FileWave)
 - Jamf Pro (Need contributions!)
 - Jamf School (Need contributions!)
