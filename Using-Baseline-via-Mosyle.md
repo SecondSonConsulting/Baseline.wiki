@@ -10,6 +10,8 @@ Upload the mobileconfig file to Mosyle using the "Custom Certificates/Profiles" 
 ## Zero Touch 
 In order for Baseline to work in a "zero touch" context with Mosyle, a signed/notarized version of the Baseline pkg (including the LaunchDaemon) should be uploaded to your Automated Deployment Profile so that it is installed via MDM protocol Install Enterprise App immediately upon enrollment.
 
+![image](https://github.com/SecondSonConsulting/Baseline/assets/106293503/4679da7f-127a-4360-805b-80e449629381)
+
 A configuration profile should be assigned in a way that it is delivered to the device immediately and automatically upon enrollment.
 
 ## On-Demand/Self-Service
