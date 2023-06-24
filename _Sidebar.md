@@ -14,7 +14,7 @@
 
 ### [Defining Additional Features](https://github.com/SecondSonConsulting/Baseline/wiki/Defining-Additional-Features)
 
-### Using Baseline with your MDM
+### [Using Baseline with your MDM](https://github.com/SecondSonConsulting/Baseline/wiki/Using-Baseline-with-your-MDM)
 - [Mosyle](https://github.com/SecondSonConsulting/Baseline/wiki/Using-Baseline-via-Mosyle)
 - JumpCloud (Need contributions!)
 - Addigy (Need contributions!)
