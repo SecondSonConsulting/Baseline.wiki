@@ -13,3 +13,11 @@
 ### [Customizing Icons and Messaging](https://github.com/SecondSonConsulting/Baseline/wiki/Customizing-Icons-and-Messaging)
 
 ### [Defining Additional Features](https://github.com/SecondSonConsulting/Baseline/wiki/Defining-Additional-Features)
+
+### Using Baseline with your MDM
+- [Mosyle](https://github.com/SecondSonConsulting/Baseline/wiki/Using-Baseline-via-Mosyle)
+- Jamf (Need contributions!)
+- JumpCloud (Need contributions!)
+- Addigy (Need contributions!)
+- Kandji (Need contributions!)
+- Filewave (Need contributions!)
