@@ -16,8 +16,9 @@
 
 ### Using Baseline with your MDM
 - [Mosyle](https://github.com/SecondSonConsulting/Baseline/wiki/Using-Baseline-via-Mosyle)
-- Jamf (Need contributions!)
 - JumpCloud (Need contributions!)
 - Addigy (Need contributions!)
 - Kandji (Need contributions!)
 - Filewave (Need contributions!)
+- Jamf Pro (Need contributions!)
+- Jamf School (Need contributions!)
