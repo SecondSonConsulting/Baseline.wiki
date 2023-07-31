@@ -5,9 +5,10 @@ If using the provided PKG, or an unmodified version of `Baseline.sh`, then the p
 See the [Example Configuration Profiles](https://github.com/SecondSonConsulting/Baseline/tree/main/ExampleConfigurationFiles) folder on the project for reference.
 
 ## Using iMazing Profile Editor
-Currently Baseline is not included in the iMazing Profile Editor default repository. When the initial feature set is complete, there will be a pull request to make this happen.
+Baseline is now included by default in the official iMazing Profile Editor Profile Manifest repository.
 
-For now, you can utilize iMazing by downloading the plist file in the [Profile Manifest](https://github.com/SecondSonConsulting/Baseline/tree/main/ProfileManifest) folder of this Github repo and then following the "Simple customization" instructions to get it in place on your workstation: https://imazing.com/guides/imazing-profile-editor-working-with-custom-preference-manifests
+## Jamf JSON Schema
+Jamf users can make use of this automatically generated [JSON schema based off of the official Profile Manifest](https://github.com/Jamf-Custom-Profile-Schemas/ProfileManifestsMirror/blob/main/manifests/ManagedPreferencesApplications/com.secondsonconsulting.baseline.json).
 
 ## Using a .plist File Instead of a Configuration Profile
 A plist can be used in place of the mobileconfig profile by placing it in `/usr/local/Baseline/BaselineConfig.plist`. A file placed here will supercede a mobileconfig profile. There is an example plist file provided in the "ExampleConfigurationFiles" folder of the project repo. iMazing Profile Editor "Export Configuration Payload as Plist" feature can be used as well.
