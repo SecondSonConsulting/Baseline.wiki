@@ -20,5 +20,6 @@
 - [Addigy](https://github.com/SecondSonConsulting/Baseline/wiki/Addigy)
 - Kandji (Need contributions!)
 - [FileWave](https://github.com/SecondSonConsulting/Baseline/wiki/Using-Baseline-via-FileWave)
+- [Workspace ONE](https://github.com/SecondSonConsulting/Baseline/wiki/Workspace-ONE)
 - Jamf Pro (Need contributions!)
 - Jamf School (Need contributions!)
