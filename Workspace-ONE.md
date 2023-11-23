@@ -72,4 +72,4 @@ To deploy a mobile config profile, use the "Custom Settings" section of the prof
 ```
 
 # Thank You
-Huge thanks to [@denmoff](https://github.com/denmoff) for contributing this guide.
+Huge thanks to Dennis Moffett [@denmoff](https://github.com/denmoff) for contributing this guide.
