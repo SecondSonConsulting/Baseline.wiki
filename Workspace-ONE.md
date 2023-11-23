@@ -70,3 +70,6 @@ To deploy a mobile config profile, use the "Custom Settings" section of the prof
 	<false/>
 </dict>
 ```
+
+# Thank You
+Huge thanks to [@denmoff](https://github.com/denmoff) for contributing this guide.
