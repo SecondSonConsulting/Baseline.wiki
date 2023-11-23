@@ -17,7 +17,7 @@
 ### [Using Baseline with your MDM](https://github.com/SecondSonConsulting/Baseline/wiki/Using-Baseline-with-your-MDM)
 - [Mosyle](https://github.com/SecondSonConsulting/Baseline/wiki/Using-Baseline-via-Mosyle)
 - JumpCloud (Need contributions!)
-- Addigy (Need contributions!)
+- [Addigy](https://github.com/SecondSonConsulting/Baseline/wiki/Addigy)
 - Kandji (Need contributions!)
 - [FileWave](https://github.com/SecondSonConsulting/Baseline/wiki/Using-Baseline-via-FileWave)
 - Jamf Pro (Need contributions!)
