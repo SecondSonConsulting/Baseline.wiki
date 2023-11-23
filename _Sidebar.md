@@ -19,6 +19,7 @@
 - JumpCloud (Need contributions!)
 - [Addigy](https://github.com/SecondSonConsulting/Baseline/wiki/Addigy)
 - Kandji (Need contributions!)
+- Microsoft Intone (Need contributions!)
 - [FileWave](https://github.com/SecondSonConsulting/Baseline/wiki/Using-Baseline-via-FileWave)
 - [Workspace ONE](https://github.com/SecondSonConsulting/Baseline/wiki/Workspace-ONE)
 - Jamf Pro (Need contributions!)
