@@ -24,3 +24,4 @@
 - [Workspace ONE](https://github.com/SecondSonConsulting/Baseline/wiki/Workspace-ONE)
 - Jamf Pro (Need contributions!)
 - Jamf School (Need contributions!)
+- Microsoft Intune (Need contributions!)
