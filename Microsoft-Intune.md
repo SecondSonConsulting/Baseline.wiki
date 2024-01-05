@@ -1,3 +1,6 @@
+## Community Contribution
+This guide was contributed by @pattiobear
+
 ## General Guidance for Using Baseline with Microsoft Intune
 Groups in Intune (especially dynamic groups) are slow to update as group data is stored in AzureAD and there is a delay in syncing between Intune and AzureAD. For time-sensitive deployments (e.g. zero-touch) it's recommended to scope to All Users or All Devices. Narrow scope by using Intune-native [device filters](https://intune.microsoft.com/#view/Microsoft_Intune_DeviceSettings/DevicesMenu/~/assignmentFilters) ([Microsoft documentation](https://learn.microsoft.com/en-us/mem/intune/fundamentals/filters)).
 Many thanks to Luke Hawkins, Chris McFall, and Johan Kjellman in the MacAdmins Slack for providing the foundation of most of this documentation.
