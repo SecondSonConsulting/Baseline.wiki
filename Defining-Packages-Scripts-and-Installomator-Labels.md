@@ -10,6 +10,7 @@ Baseline performs actions based on a configuration profile delivered via MDM or 
 By default, Baseline runs Installomator labels with the following arguments in order to ensure users are not prompted to quit applications:
 `BLOCKING_PROCESS_ACTION=kill`
 `NOTIFY=silent`
+See the [Defining Additional Features](https://github.com/SecondSonConsulting/Baseline/wiki/Defining-Additional-Features) page if you do not want these Installomator options to be used.
 
  Required arguments for an Installomator label:
 - `<DisplayName>` : The human facing name of this item.
@@ -17,6 +18,7 @@ By default, Baseline runs Installomator labels with the following arguments in o
 
 Optional arguments for an Installomator label:
 - `<Arguments>` : Additional options/arguments passed to Installomator for this label. These can be simple, or a complete `valuesfromarguments` custom label.
+- `<Icon>` : Define an icon which will appear on this row of the SwiftDialog list view. See [SwiftDialog documentation](https://github.com/swiftDialog/swiftDialog/wiki/Item-Lists) for more details.
 
 Example Installomator configurations:
 ```
@@ -35,6 +37,8 @@ Example Installomator configurations:
         <string>valuesfromarguments</string>
         <key>Arguments</key>
         <string>"name=desktoppr" "type=pkg" "downloadURL=https://github.com/scriptingosx/desktoppr/releases/download/v0.3/desktoppr-0.3.pkg" "expectedTeamID=JME5BW3F3R"</string>
+        <key>Icon</key>
+        <string>SF=desktopcomputer</string>
     </dict>
 </array>
 ```
@@ -51,6 +55,7 @@ Optional arguments for Packages:
 - `<TeamID>` : Use this to define the expected TeamID of a signed package in order to verify the authenticity.
 - `<MD5>` : Use this to define the expected md5 hash to ensure the integrity of your package.
 - `<Arguments>` : In the rare cases a .pkg has additional arguments you wish to pass through the `installer` command, you can do so using this key.
+- `<Icon>` : Define an icon which will appear on this row of the SwiftDialog list view. See [SwiftDialog documentation](https://github.com/swiftDialog/swiftDialog/wiki/Item-Lists) for more details.
 
 ## Defining `Scripts`
 Required arguments for Scripts:
@@ -63,6 +68,7 @@ Required arguments for Scripts:
 Optional arguments for Scripts:
 - `<MD5>` : Use this to define the expected md5 hash to ensure the integrity of your script.
 - `<Arguments>` : Use this to define additional arguments you wish to pass to your script.
+- `<Icon>` : Define an icon which will appear on this row of the SwiftDialog list view. See [SwiftDialog documentation](https://github.com/swiftDialog/swiftDialog/wiki/Item-Lists) for more details.
 
 ```
 
