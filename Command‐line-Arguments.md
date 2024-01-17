@@ -11,6 +11,6 @@ When Baseline is run directly as a script, there are some command-line options w
 
 ## Run in Silent-Mode
 `-s|--silent|--silent-mode`
-	- Enables "Silent Mode" for Baseline
-	- Baseline will no longer use any SwiftDialog features and SwiftDialog will not be automatically installed.
-	- Baseline will not check whether a user is fully logged in. Baseline will run even at the loginwindow or prior to a user account being created.
+- Enables "Silent Mode" for Baseline
+- Baseline will no longer use any SwiftDialog features and SwiftDialog will not be automatically installed.
+- Baseline will not check whether a user is fully logged in. Baseline will run even at the loginwindow or prior to a user account being created.
