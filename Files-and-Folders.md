@@ -5,6 +5,7 @@ Baseline assets are installed in the following directory: `/usr/local/Baseline`
 Within the Baseline folder are the following:
 - `Packages/`
 - `Scripts/`
+- `Icons/`
 - `Baseline.sh`
 
 The installation package also installs and loads a LaunchDaemon: `/Library/LaunchDaemons/com.secondsonconsulting.baseline.plist`
