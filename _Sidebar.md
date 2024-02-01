@@ -24,3 +24,5 @@
 - Jamf Pro (Need contributions!)
 - Jamf School (Need contributions!)
 - [Microsoft Intune](https://github.com/SecondSonConsulting/Baseline/wiki/Microsoft-Intune)
+
+### [Contributing to Baseline](https://github.com/SecondSonConsulting/Baseline/wiki/Contributing-to-Baseline)
