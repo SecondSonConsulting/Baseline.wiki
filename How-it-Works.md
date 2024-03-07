@@ -14,7 +14,10 @@ Once the primary script is run, the following sequence occurs:
     1. This process does not have a timeout and will continue to wait until a user has logged in.
     1. This wait period is skipped if the `--silent` command-line argument has been used.
 1. Next, `InitialScripts` are processed.
-    1. There is no SwiftDialog component to `InitialScripts`. This is where you can customize your welcome experience to suit your use case by writing your own SwiftDialog script and calling it here.
+    1. There is no built-in SwiftDialog component to `InitialScripts`. This is where you can customize your welcome experience to suit your use case by writing your own SwiftDialog script and calling it here.
+1. After `InitialScripts` complete, Baseline then looks _again_ for a configuration file.
+    1. The same priority of Command-Line argument, then Plist in `/usr/local/Baseline/BaselineConfig.plist`, and then MDM Configuration Profile is used.
+    1. If your `InitialScripts` result in a new Plist being added to `/usr/local/Baseline/BaselineConfig.plist`, then Baseline will now use `/usr/local/Baseline/BaselineConfig.plist` for the remainder of it's run.
 1. Once `InitialScripts` are completed, a SwiftDialog progress list will show each additional item as it is processed.
 1. Installomator is used to process any labels defined in the configuration profile
 2. Any packages defined in the configuration profile are run.
