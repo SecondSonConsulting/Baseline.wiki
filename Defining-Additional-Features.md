@@ -88,3 +88,6 @@
 - If set to `true`, Baseline will use the native Installomator/swiftDialog integration.
 - This will bring a lot more information per line item on what's happening during installation of Installomator labels, but that functionality will not be present in packages or scripts processed by Baseline unless you program it yourself.
 
+## Configuring `SilentMode`
+- Boolean, defaults to `false`
+- If set to `true`, Baseline will run in Silent Mode. There will be no SwiftDialog windows, no user interaction, and Baseline will not wait for an end user to be logged in before processing items.
