@@ -19,6 +19,7 @@ See the [Defining Additional Features](https://github.com/SecondSonConsulting/Ba
 Optional arguments for an Installomator label:
 - `<Arguments>` : Additional options/arguments passed to Installomator for this label. These can be simple, or a complete `valuesfromarguments` custom label.
 - `<Icon>` : Define an icon which will appear on this row of the SwiftDialog list view. See [SwiftDialog documentation](https://github.com/swiftDialog/swiftDialog/wiki/Item-Lists) for more details.
+- `<Subtitle>` : Define a sub-title to be added to the row under the DisplayName of the SwiftDialog List View. [SwiftDialog documentation](https://github.com/swiftDialog/swiftDialog/wiki/Item-Lists)
 
 Example Installomator configurations:
 ```
@@ -39,6 +40,8 @@ Example Installomator configurations:
         <string>"name=desktoppr" "type=pkg" "downloadURL=https://github.com/scriptingosx/desktoppr/releases/download/v0.3/desktoppr-0.3.pkg" "expectedTeamID=JME5BW3F3R"</string>
         <key>Icon</key>
         <string>SF=desktopcomputer</string>
+        <key>Subtitle</key>
+        <string>A utility for setting the desktop wallpaper.</string>
     </dict>
 </array>
 ```
@@ -56,6 +59,7 @@ Optional arguments for Packages:
 - `<MD5>` : Use this to define the expected md5 hash to ensure the integrity of your package.
 - `<Arguments>` : In the rare cases a .pkg has additional arguments you wish to pass through the `installer` command, you can do so using this key.
 - `<Icon>` : Define an icon which will appear on this row of the SwiftDialog list view. See [SwiftDialog documentation](https://github.com/swiftDialog/swiftDialog/wiki/Item-Lists) for more details.
+- `<Subtitle>` : Define a sub-title to be added to the row under the DisplayName of the SwiftDialog List View. [SwiftDialog documentation](https://github.com/swiftDialog/swiftDialog/wiki/Item-Lists)
 
 ## Defining `Scripts`
 Required arguments for Scripts:
@@ -69,6 +73,7 @@ Optional arguments for Scripts:
 - `<MD5>` : Use this to define the expected md5 hash to ensure the integrity of your script.
 - `<Arguments>` : Use this to define additional arguments you wish to pass to your script.
 - `<Icon>` : Define an icon which will appear on this row of the SwiftDialog list view. See [SwiftDialog documentation](https://github.com/swiftDialog/swiftDialog/wiki/Item-Lists) for more details.
+- `<Subtitle>` : Define a sub-title to be added to the row under the DisplayName of the SwiftDialog List View. [SwiftDialog documentation](https://github.com/swiftDialog/swiftDialog/wiki/Item-Lists)
 
 ```
 
