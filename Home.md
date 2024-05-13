@@ -1,6 +1,7 @@
 # Baseline
-![Baseline-Progress](https://user-images.githubusercontent.com/106293503/215353375-baee3354-9cf8-463b-b92d-65fde266498c.png)
+
 An MDM agnostic zero touch or light touch solution for macOS. 
+![Baseline](https://github.com/SecondSonConsulting/Baseline/assets/106293503/a18b558e-bda5-4c1d-bf6c-1d2f046963f9)
 
 By leveraging SwiftDialog, Installomator, and original code, Baseline provides an automated way to install applications and run scripts. Configure the behavior of Baseline via a mobileconfig file. Baseline will install packages, scripts, and Installomator labels as defined in the configuration profile.
 
