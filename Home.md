@@ -1,5 +1,6 @@
 # Baseline
 ![Baseline](https://github.com/SecondSonConsulting/Baseline/assets/106293503/a18b558e-bda5-4c1d-bf6c-1d2f046963f9)
+
 An MDM agnostic zero touch or light touch solution for macOS. 
 
 
