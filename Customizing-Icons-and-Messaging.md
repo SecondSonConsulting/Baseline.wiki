@@ -20,7 +20,7 @@ You can pass any supported SwiftDialog options for these keys. You can customize
 
 - In the following example, we will change the Title and add an Overlay Icon for the List Dialog window, but leave the other options (like `--message` and `--icon`) at the Baseline default values. We will also use a custom icon for the Failure window:
 
-```
+```xml
 <key>DialogListOptions</key>
 <string>--title "This is a Custom Title" --overlayicon "/System/Applications/System Settings.app"</string>
 <key>DialogFailureOptions</key>
