@@ -1,7 +1,7 @@
 ## Configuring `Restart`
 - By default, Baseline forces a restart on the device upon completion of all tasks. If you do not want this, you can add a boolean key of `Restart` and provide the value `false`
     
-```
+```xml
 <key>Restart</key>
 <false/>
 ```
@@ -11,7 +11,7 @@
 - Boolean, default is `false`
 - If set to true, Baseline will force a logout at the end of the run.
 - If `LogOut` and `Restart` are both set to `true`, then `Restart` takes priority.
-```
+```xml
 <key>LogOut</key>
 <true/>
 ```
@@ -23,7 +23,7 @@
 - Do not escape whitespace with a `\`
 - Do not quote your file path, even if there are spaces
 - Avoid special characters
-```
+```xml
 <key>ExitCondition</key>
 <string>/Applications/Google Chrome.app</string>
 ```
@@ -42,7 +42,7 @@
 - The LaunchDaemon will still always be deleted, in order to prevent multiple runs.
 - This key defaults to `true` and can be omitted if you wish to keep the previous behavior to delete the Baseline folder.
     
-```
+```xml
 <key>CleanupAfterUse</key>
 <false/>
 ```
