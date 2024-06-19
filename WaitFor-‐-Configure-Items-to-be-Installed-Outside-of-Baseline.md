@@ -1,6 +1,6 @@
 ## `WaitFor`
 Baseline v2.2 and later
-This is an array of dictionaries, just like Packages, Installomator Labels, and Scripts. Designed for use with VPP or MDM delivered apps. Once all other items are processed, Baseline will begin waiting for each of these paths to exist on the device.
+This is an array of dictionaries, just like Packages, Installomator Labels, and Scripts. Designed for use with VPP, munki, or MDM delivered apps. Once all other items are processed, Baseline will begin waiting for each of these paths to exist on the device.
 Just like `Scripts` `Installomator` or `Packages`, `WaitFor` items can be configured with Icons, Subtitles, and Display Names.
 
 Define `Path` as a file path for a file you want Baseline to wait for and mark complete once that file exists. 
