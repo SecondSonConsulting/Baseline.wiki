@@ -22,7 +22,7 @@ Optional arguments for an Installomator label:
 - `<Subtitle>` : Define a sub-title to be added to the row under the DisplayName of the SwiftDialog List View. [SwiftDialog documentation](https://github.com/swiftDialog/swiftDialog/wiki/Item-Lists)
 
 Example Installomator configurations:
-```
+```xml
 <key>Installomator</key>
 <array>
     <dict>
@@ -75,7 +75,7 @@ Optional arguments for Scripts:
 - `<Icon>` : Define an icon which will appear on this row of the SwiftDialog list view. See [SwiftDialog documentation](https://github.com/swiftDialog/swiftDialog/wiki/Item-Lists) for more details.
 - `<Subtitle>` : Define a sub-title to be added to the row under the DisplayName of the SwiftDialog List View. [SwiftDialog documentation](https://github.com/swiftDialog/swiftDialog/wiki/Item-Lists)
 
-```
+```xml
 
 <key>Scripts</key>
 <array>
