@@ -22,6 +22,7 @@ Once the primary script is run, the following sequence occurs:
 1. Installomator is used to process any labels defined in the configuration profile
 2. Any packages defined in the configuration profile are run.
 3. Any scripts defined in the configuration profile are run.
+1. Baseline will now wait for any items defined as `WaitFor` items (such as VPP, MDM, or munki installed items.) Default timeout 5 minutes before any items which haven't arrived are considered Failed.
 4. If a custom app icon has been configured for SwiftDialog, then it will be reinstalled in order to pickup this icon.
      1. This can be managed with the `ReinstallDialog` key set to `true` or `false`.
 5. Baseline deletes the LaunchDaemon, so that it is not loaded again after a restart.
