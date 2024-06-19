@@ -10,6 +10,8 @@
 
 ### [Defining Packages Scripts and Installomator Labels](https://github.com/SecondSonConsulting/Baseline/wiki/Defining-Packages-Scripts-and-Installomator-Labels)
 
+### [WaitFor - Define items which will be installed by other tools](https://github.com/SecondSonConsulting/Baseline/wiki/WaitFor-%E2%80%90-Configure-Items-to-be-Installed-Outside-of-Baseline)
+
 ### [Customizing Icons and Messaging](https://github.com/SecondSonConsulting/Baseline/wiki/Customizing-Icons-and-Messaging)
 
 ### [Defining Additional Features](https://github.com/SecondSonConsulting/Baseline/wiki/Defining-Additional-Features)
