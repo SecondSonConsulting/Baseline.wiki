@@ -25,6 +25,6 @@
 - Kandji (Need contributions!)
 - [FileWave](https://github.com/SecondSonConsulting/Baseline/wiki/Using-Baseline-via-FileWave)
 - [Workspace ONE](https://github.com/SecondSonConsulting/Baseline/wiki/Workspace-ONE)
-- Jamf Pro (Need contributions!)
+- [Jamf Pro](https://github.com/SecondSonConsulting/Baseline/wiki/Using-Baseline-via-Jamf-Pro)
 - Jamf School (Need contributions!)
 - [Microsoft Intune](https://github.com/SecondSonConsulting/Baseline/wiki/Using-Baseline-via-Microsoft-Intune)
