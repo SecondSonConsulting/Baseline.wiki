@@ -2,6 +2,10 @@ Baseline is designed to be MDM agnostic, or require no MDM at all.
 
 We rely on the community to provide guidance and instructions for how to use Baseline with any given MDM.
 
+Please feel free to contribute updates, corrections, or fixes using any of the methods below. We will keep this as up to date as possible.
+
+We will also accept alternate submissions for various strategies. There are many ways Baseline may be configured on the same platform, so if you have an alternate method please feel free to contribute!
+
 # How to Contribute
 Please contribute by contacting us in whichever manner you prefer:
 - DM @BigMacAdmin on the Mac Admins Slack.
