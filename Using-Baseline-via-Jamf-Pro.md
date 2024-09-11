@@ -13,4 +13,4 @@ This guide will detail how to utilize [Baseline](https://github.com/SecondSonCon
 
 # Darrin Pertschi - Using Jamf Pro with Baseline General Guide
 Fellow Mac Admin Darrin Pertschi was kind enough to write up a basic guide on using Baseline with Jamf Pro
-
+[https://github.com/SecondSonConsulting/Baseline/wiki/Darrin-Pertschi-%E2%80%90-Using-Baseline-with-Jamf-Pro](https://github.com/SecondSonConsulting/Baseline/wiki/Darrin-Pertschi-%E2%80%90-Using-Baseline-with-Jamf-Pro)
