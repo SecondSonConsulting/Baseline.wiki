@@ -14,7 +14,7 @@ Wait a few seconds for the .pkg to be parsed and go to https://a.simplemdm.com/a
 your desired group.
 
 ## Configuration Profile
-Upload the mobileconfig file to simpleMDM got to [https://a.simplemdm.com/admin/profiles](https://a.simplemdm.com/admin/profiles) -> Create Profile -> Custom Configuration Profile 
+Upload the mobileconfig file to simpleMDM go to [https://a.simplemdm.com/admin/profiles](https://a.simplemdm.com/admin/profiles) -> Create Profile -> Custom Configuration Profile 
 
 [https://a.simplemdm.com/admin/custom_configuration_profiles/new](https://a.simplemdm.com/admin/custom_configuration_profiles/new) -> Click on Choose File and upload your mobileconfig -> Click save
 
