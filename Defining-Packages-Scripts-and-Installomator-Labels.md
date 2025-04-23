@@ -57,6 +57,7 @@ Required arguments for Packages:
 Optional arguments for Packages:
 - `<TeamID>` : Use this to define the expected TeamID of a signed package in order to verify the authenticity.
 - `<MD5>` : Use this to define the expected md5 hash to ensure the integrity of your package.
+- `<SHA256>` : Use this to define the expected SHA256 hash to ensure the integrity of your package.
 - `<Arguments>` : In the rare cases a .pkg has additional arguments you wish to pass through the `installer` command, you can do so using this key.
 - `<Icon>` : Define an icon which will appear on this row of the SwiftDialog list view. See [SwiftDialog documentation](https://github.com/swiftDialog/swiftDialog/wiki/Item-Lists) for more details.
 - `<Subtitle>` : Define a sub-title to be added to the row under the DisplayName of the SwiftDialog List View. [SwiftDialog documentation](https://github.com/swiftDialog/swiftDialog/wiki/Item-Lists)
@@ -71,6 +72,7 @@ Required arguments for Scripts:
 
 Optional arguments for Scripts:
 - `<MD5>` : Use this to define the expected md5 hash to ensure the integrity of your script.
+- `<SHA256>` : Use this to define the expected SHA256 hash to ensure the integrity of your script.
 - `<Arguments>` : Use this to define additional arguments you wish to pass to your script.
 - `<Icon>` : Define an icon which will appear on this row of the SwiftDialog list view. See [SwiftDialog documentation](https://github.com/swiftDialog/swiftDialog/wiki/Item-Lists) for more details.
 - `<Subtitle>` : Define a sub-title to be added to the row under the DisplayName of the SwiftDialog List View. [SwiftDialog documentation](https://github.com/swiftDialog/swiftDialog/wiki/Item-Lists)
