@@ -67,16 +67,8 @@
 - Boolean, defaults is `false`
 - If set to true the `--button1disabled` feature of swiftDialog will not be used. 
 
-## Configuring `ReinstallDialog`
-- Use this key to configure whether swiftDialog will be reinstalled as the final step of Baseline.
-- Boolean, default is neutral (omit this key entirely to retain default behavior)
-- swiftDialog has a feature to change the icon of the app bundle by placing a png file at `/Library/Application Support/Dialog/Dialog.png`
-- This key is useful, because you can deliver this icon via a Baseline item and Baseline will reinstall swiftDialog so that the icon is adopted for your app bundle.
-- swiftDialog will be reinstalled with the same priority as the initial deployment (a custom pkg in the swiftDialog directory, Installomator, or a direct download from Github which is programmed within Baseline.)
-- Configuration behavior:
-	- If this key is omitted from the Baseline configuration file, then swiftDialog will be reinstalled as the last Baseline item *if the custom png file exists.*
-	- If this key is set to `false` then swiftDialog will not be reinstalled, even if a custom icon is found. This is useful if you're running Baseline for circumstances aside from initial workstation deployment.
-	- If this key is set to `true` then swiftDialog will be reinstalled as the last Baseline item, regardless of any other circumstances
+## Configuring `ReinstallDialog` <DEPRECATED>
+- This key is deprecated as of v2.3, as it is no longer needed to achieve the goal of setting a custom Dialog icon.
 
 ## Configuring `IgnoreDefaultInstallomatorOptions`
 - Boolean, defaults to `false`
