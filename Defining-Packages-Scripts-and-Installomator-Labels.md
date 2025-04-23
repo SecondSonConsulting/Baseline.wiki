@@ -73,6 +73,7 @@ Required arguments for Scripts:
 Optional arguments for Scripts:
 - `<MD5>` : Use this to define the expected md5 hash to ensure the integrity of your script.
 - `<SHA256>` : Use this to define the expected SHA256 hash to ensure the integrity of your script.
+- `<AsUser>` : Boolean, defaults false. Use this to have Baseline run the designated script in the logged in user context. If true while no user is logged in, the items will be skipped and marked as Failed.
 - `<Arguments>` : Use this to define additional arguments you wish to pass to your script.
 - `<Icon>` : Define an icon which will appear on this row of the SwiftDialog list view. See [SwiftDialog documentation](https://github.com/swiftDialog/swiftDialog/wiki/Item-Lists) for more details.
 - `<Subtitle>` : Define a sub-title to be added to the row under the DisplayName of the SwiftDialog List View. [SwiftDialog documentation](https://github.com/swiftDialog/swiftDialog/wiki/Item-Lists)
