@@ -99,3 +99,10 @@ Optional arguments for Scripts:
 - InitialScripts are run immediately upon a confirmed end user login, and prior to the main Dialog list.
 - There is no SwiftDialog window open while Initial Scripts are being processed. This means admins are welcome to create their own custom SwiftDialog experience with branding and messaging as you see fit.
 - It is recommended that Initial Scripts call a dialog window with the `--blurscreen` and `--ontop` options to match the defaults used in the main Baseline script.
+
+## Defining `FinalScripts`
+
+- InitialScripts are processed by the same function as `Scripts` and thus have the same requirements and features.
+- `FinalScripts` are run after all other items are processed, but before the List View window closes.
+- The intention is to use these to trigger webhooks or other completion tasks, but they can be used for anything you use a script to do.
+- Utilize the `CloseListBeforeFinalScripts` feature to close the List View before running these. This allows you to create scripts requiring user action (via swiftDialog or other mechanism) before Baseline completes.
