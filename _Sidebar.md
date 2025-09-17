@@ -30,3 +30,6 @@
 - Kandji (Need contributions!)
 - Hexnode (Need contributions!)
 - Jamf School (Need contributions!)
+
+### Additional Resources
+- [DEPNotify-to-Baseline - A guide on how to utilize Baseline to provide the same functionality the Jamf DEPNotify-Starter script provides.](https://github.com/mpermann/DEPNotify-to-Baseline)
