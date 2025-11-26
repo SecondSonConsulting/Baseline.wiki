@@ -48,3 +48,4 @@ This trick would only work on macOS 15+ due to the use of built in `jq`.
 ```
 
 <img width="950" height="862" alt="image" src="https://github.com/user-attachments/assets/aa4e912b-8354-4672-b86e-3c9d8fc0709d" />
+(This trick was submitted by an anonymous Mac Admin, thank you for making things better for everyone, friend.)
