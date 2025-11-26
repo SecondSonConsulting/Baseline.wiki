@@ -1,6 +1,8 @@
 # Overview
 This page highlights some MDM agnostic tricks and pro tips for customizing Baseline.
 
+If you'd like to submit your own Pro Tip for inclusion here, please open a Github Issue.
+
 ## Call a binary using the Scripts modules
 In Baseline, anywhere you can define a `ScriptPath` you can instead provide the path to a binary, and then pass arguments using the `AdditionalArguments` key.
 ```
