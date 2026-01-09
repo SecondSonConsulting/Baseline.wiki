@@ -27,8 +27,8 @@
 - [Workspace ONE](https://github.com/SecondSonConsulting/Baseline/wiki/Workspace-ONE)
 - [Jamf Pro](https://github.com/SecondSonConsulting/Baseline/wiki/Using-Baseline-via-Jamf-Pro)
 - [Microsoft Intune](https://github.com/SecondSonConsulting/Baseline/wiki/Using-Baseline-via-Microsoft-Intune)
+- [Hexnode](https://github.com/SecondSonConsulting/Baseline/wiki/Using-Baseline-via-Hexnode)
 - Kandji (Need contributions!)
-- Hexnode (Need contributions!)
 - Jamf School (Need contributions!)
 
 ### Additional Resources
