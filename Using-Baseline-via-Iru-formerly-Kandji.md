@@ -110,7 +110,7 @@ Alternatively, you can reference the item by name using `--item "AppName"` inste
 					<key>ScriptPath</key>
 					<string>/usr/local/bin/kandji</string>
 					<key>Arguments</key>
-					<string>library YOUR-BLUEPRINT-SWITCHER-ITEM-UUID-HERE</string>
+					<string>library YOUR-BLUEPRINT-SWITCHER-ITEM-UUID-HERE -F</string>
 				</dict>
 			</array>
 		</dict>
@@ -182,7 +182,7 @@ Configure Blueprint Switcher as a custom script in Kandji and add it to either y
     <key>ScriptPath</key>
     <string>/usr/local/bin/kandji</string>
     <key>Arguments</key>
-    <string>library YOUR-BLUEPRINT-SWITCHER-ITEM-UUID-HERE</string>
+    <string>library YOUR-BLUEPRINT-SWITCHER-ITEM-UUID-HERE -F</string>
 </dict>
 ```
 
