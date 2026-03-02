@@ -28,8 +28,7 @@
 - [Jamf Pro](https://github.com/SecondSonConsulting/Baseline/wiki/Using-Baseline-via-Jamf-Pro)
 - [Microsoft Intune](https://github.com/SecondSonConsulting/Baseline/wiki/Using-Baseline-via-Microsoft-Intune)
 - [Hexnode](https://github.com/SecondSonConsulting/Baseline/wiki/Using-Baseline-via-Hexnode)
-- Kandji (Need contributions!)
-- Jamf School (Need contributions!)
+- [Iru formerly Kandji](https://github.com/SecondSonConsulting/Baseline/wiki/Using-Baseline-via-Iru-formerly-Kandji)
 
 ### Additional Resources
 - [DEPNotify-to-Baseline - A guide on how to utilize Baseline to provide the same functionality the Jamf DEPNotify-Starter script provides.](https://github.com/mpermann/DEPNotify-to-Baseline)
