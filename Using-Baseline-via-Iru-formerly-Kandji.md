@@ -23,7 +23,7 @@ Baseline is configured via a `.mobileconfig` file with the payload type `com.sec
 
 ### Profile Structure
 
-Each item in the `Scripts` array calls a Kandji library item by UUID. The critical detail here is separating the binary (`ScriptPath`) from its arguments (`Arguments`) — do **not** put the full command string in `ScriptPath`.
+Each item in the `Scripts` array calls a Kandji library item by UUID. The critical detail here is separating the binary (`ScriptPath`) from its arguments (`Arguments`) — do **not** put the full command string in `ScriptPath`. You must also include `-F` as an argument.
 
 **Correct:**
 ```xml
@@ -37,11 +37,11 @@ Each item in the `Scripts` array calls a Kandji library item by UUID. The critic
     <key>ScriptPath</key>
     <string>/usr/local/bin/kandji</string>
     <key>Arguments</key>
-    <string>library YOUR-LIBRARY-ITEM-UUID-HERE</string>
+    <string>library YOUR-LIBRARY-ITEM-UUID-HERE -F</string>
 </dict>
 ```
 
-**Incorrect** (will fail — Baseline tries to execute this as a binary path):
+**Incorrect** (will fail — Baseline tries to execute this as a binary path and missing `-F` argument):
 ```xml
 <key>ScriptPath</key>
 <string>/usr/local/bin/kandji library YOUR-LIBRARY-ITEM-UUID-HERE</string>
