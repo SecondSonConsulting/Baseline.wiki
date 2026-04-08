@@ -29,5 +29,5 @@ Optional arguments for an Installomator label:
 </array>
 ```
 
-## `WaitForTimout`
+## `WaitForTimeout`
 This is an optional integer value representing how many seconds Baseline should wait before considering remaining `WaitFor` items to be failed. This timer starts when Baseline starts. Default is `600` (ten minutes).
