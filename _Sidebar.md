@@ -16,6 +16,8 @@
 
 ### [Defining Additional Features](https://github.com/SecondSonConsulting/Baseline/wiki/Defining-Additional-Features)
 
+### [Command Line Arguments](https://github.com/SecondSonConsulting/Baseline/wiki/Command%E2%80%90line-Arguments)
+
 ### [Contributing to Baseline](https://github.com/SecondSonConsulting/Baseline/wiki/Contributing-to-Baseline)
 
 ### [Using Baseline with your MDM](https://github.com/SecondSonConsulting/Baseline/wiki/Using-Baseline-with-your-MDM)
