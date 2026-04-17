@@ -20,6 +20,9 @@ Optional arguments for an Installomator label:
 - `<Arguments>` : Additional options/arguments passed to Installomator for this label. These can be simple, or a complete `valuesfromarguments` custom label.
 - `<Icon>` : Define an icon which will appear on this row of the SwiftDialog list view. See [SwiftDialog documentation](https://github.com/swiftDialog/swiftDialog/wiki/Item-Lists) for more details.
 - `<Subtitle>` : Define a sub-title to be added to the row under the DisplayName of the SwiftDialog List View. [SwiftDialog documentation](https://github.com/swiftDialog/swiftDialog/wiki/Item-Lists)
+- `<StatusIconWait>`, `<StatusIconSuccess>`, and `<StatusIconFail>` : Use a custom SF symbol status icon for this item. If this key is omitted, then the Global status icon will be used for this item. Use this syntax to set the SF Symbol value: `checkmark.seal.fill-green`  (sfsymbolname-color)
+- `<Retries>` : Define the number of times Baseline will attempt to run this item. Default is 0. Global default for this item type can be set separately from individual items (See this page for details)[https://github.com/SecondSonConsulting/Baseline/wiki/Defining-Additional-Features].
+- `<HideListView>` boolean : Set this option to `true` if you wish for Baseline to hide the list view entirely while this option runs. This might be useful if your item requires some kind of user interaction in order to complete.
 
 Example Installomator configurations:
 ```xml
@@ -42,6 +45,14 @@ Example Installomator configurations:
         <string>SF=desktopcomputer</string>
         <key>Subtitle</key>
         <string>A utility for setting the desktop wallpaper.</string>
+        <key>StatusIconFail</key>
+        <string>x.circle.fill-red</string>
+        <key>StatusIconSuccess</key>
+        <string>checkmark.seal.fill-green</string>
+        <key>StatusIconWait</key>
+        <string>hourglass</string>
+        <key>Retries</key>
+        <integer>3</integer>
     </dict>
 </array>
 ```
@@ -61,6 +72,10 @@ Optional arguments for Packages:
 - `<Arguments>` : In the rare cases a .pkg has additional arguments you wish to pass through the `installer` command, you can do so using this key.
 - `<Icon>` : Define an icon which will appear on this row of the SwiftDialog list view. See [SwiftDialog documentation](https://github.com/swiftDialog/swiftDialog/wiki/Item-Lists) for more details.
 - `<Subtitle>` : Define a sub-title to be added to the row under the DisplayName of the SwiftDialog List View. [SwiftDialog documentation](https://github.com/swiftDialog/swiftDialog/wiki/Item-Lists)
+- `<StatusIconWait>`, `<StatusIconSuccess>`, and `<StatusIconFail>` : Use a custom SF symbol status icon for this item. If this key is omitted, then the Global status icon will be used for this item. Use this syntax to set the SF Symbol value: `checkmark.seal.fill-green`  (sfsymbolname-color)
+- `<Retries>` : Define the number of times Baseline will attempt to run this item. Default is 0. Global default for this item type can be set separately from individual items (See this page for details)[https://github.com/SecondSonConsulting/Baseline/wiki/Defining-Additional-Features].
+    - For Scripts and Packages, downloads are not retried. or download retries, see the `curlOptions` feature
+- `<HideListView>` boolean : Set this option to `true` if you wish for Baseline to hide the list view entirely while this option runs. This might be useful if your item requires some kind of user interaction in order to complete.
 
 ## Defining `Scripts`
 Required arguments for Scripts:
@@ -77,6 +92,11 @@ Optional arguments for Scripts:
 - `<Arguments>` : Use this to define additional arguments you wish to pass to your script.
 - `<Icon>` : Define an icon which will appear on this row of the SwiftDialog list view. See [SwiftDialog documentation](https://github.com/swiftDialog/swiftDialog/wiki/Item-Lists) for more details.
 - `<Subtitle>` : Define a sub-title to be added to the row under the DisplayName of the SwiftDialog List View. [SwiftDialog documentation](https://github.com/swiftDialog/swiftDialog/wiki/Item-Lists)
+- `<StatusIconWait>`, `<StatusIconSuccess>`, and `<StatusIconFail>` : Use a custom SF symbol status icon for this item. If this key is omitted, then the Global status icon will be used for this item. Use this syntax to set the SF Symbol value: `checkmark.seal.fill-green`  (sfsymbolname-color)
+- `<Retries>` : Define the number of times Baseline will attempt to run this item. Default is 0. Global default for this item type can be set separately from individual items (See this page for details)[https://github.com/SecondSonConsulting/Baseline/wiki/Defining-Additional-Features].
+    - For Scripts and Packages, downloads are not retried. or download retries, see the `curlOptions` feature
+- `<HideListView>` boolean : Set this option to `true` if you wish for Baseline to hide the list view entirely while this option runs. This might be useful if your item requires some kind of user interaction in order to complete.
+
 
 ```xml
 
@@ -109,3 +129,6 @@ Optional arguments for Scripts:
 - `FinalScripts` are run after all other items are processed, but before the List View window closes.
 - The intention is to use these to trigger webhooks or other completion tasks, but they can be used for anything you use a script to do.
 - Utilize the `CloseListBeforeFinalScripts` feature to close the List View before running these. This allows you to create scripts requiring user action (via swiftDialog or other mechanism) before Baseline completes.
+
+## Curl Options
+For Scripts and Packages, each line item can contain a `CurlOptions` key. These options will be used when a remote path is defined and Baseline curls the package or script. Define curl options exactly like you would at the command line.

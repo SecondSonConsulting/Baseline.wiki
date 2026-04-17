@@ -64,3 +64,15 @@ Any value that is not customized in the configuration profile will fall back to 
      - This is used if `Restart` is `true`.
 - `--button1text "Ok"`
      - This is used if `Restart` is `false`.
+
+## Using Inspect Mode
+swiftDialog 3.0 introduced "Inspect Mode" which is an alternative method to showing progress or other information to the ListView that Baseline uses as default. To use InspectMode, include a file path to a json file using the `InspectModeJson` key.
+
+Baseline does not automatically generate `InspectMode` data for you. The burden is on the administrator to properly configure their Inspect Mode JSON file to work as desired. Check the (swiftDialog documentation here)[https://swiftdialog.app/advanced/inspect-mode/] 
+
+## Using Custom Status Icons in ListView
+swiftDialog 3.0 introduced the ability to use SFSymbols as custom status indicators on List View line items.
+
+Admins can define a default Global Status Icon for Wait, Success, and Fail. Admins can also define individual custom icons for each line item (Script, Package, or Installomator Label) by defining `StatusIconFail`, `StatusIconSuccess`, or `StatusIconWait` on each list item.
+
+SF Symbol syntax for these icons is as follows: `checkmark.seal.fill-green` 

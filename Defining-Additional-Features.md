@@ -83,3 +83,21 @@
 ## Configuring `SilentMode`
 - Boolean, defaults to `false`
 - If set to `true`, Baseline will run in Silent Mode. There will be no SwiftDialog windows, no user interaction, and Baseline will not wait for an end user to be logged in before processing items.
+
+## Retries
+- Default retry value for all types is 0
+- You can set defaults for the three major types using:
+    - `DefaultScriptRetries`
+    - `DefaultInstallomatorRetries`
+    - `DefaultPackageRetries`
+- You can override the default retries value for any individual item using: `Retries` on that item's definition
+- Note that Baseline retries do not attempt to redownload remote packages or scripts and do not retry SHA256/MD5 checksum tests. 
+    - For download retries, see the new `curlOptions` feature
+- Baseline will wait `SleepBetweenRetries` seconds between retries. Default is 5.
+
+## Skip the Success/Fail final Dialog Screen
+`SkipSuccessDialog` and `SkipFailDialog` are boolean values, which default to `false`. 
+If set to true, the final Baseline dialog window is skipped entirely. Restart or Logout actions will still happen as expected.
+
+## Skip List View
+`ShowList` is a boolean that defaults to `true`. Set this to `false` if you want Baseline to never show the default List View. This could be usedful if you want to craft your own Dialog onboarding experience, while allowing Baseline to process items in the background and maybe still display a Success/Fail dialog.
