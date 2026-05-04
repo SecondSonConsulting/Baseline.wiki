@@ -20,7 +20,7 @@ Click the + button and then:
 
 ## Mobileconfig
 
-### MCX Paylod in iMazing Profile Editor
+### MCX Payload in iMazing Profile Editor
 To configure the payload as MCX when using iMazing Profile Editor, click the "circled ellipses" button on the payload itself and choose "`Managed Client: Forced`"
 
 <img width="800" height="327" alt="Screenshot 2026-04-23 at 9 55 32 AM" src="https://github.com/user-attachments/assets/bbca982f-156f-4db7-a712-53e1b993329e" />
